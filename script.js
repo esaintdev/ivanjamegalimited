@@ -91,3 +91,13 @@ if (scrollTopBtn) {
 }
 
 console.log('Royella Hotel Website - Simple Version Loaded');
+
+// Preloader Hide
+window.addEventListener('load', () => {
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        setTimeout(() => {
+            preloader.classList.add('hide');
+        }, 500); // Slight delay to ensure smooth transition
+    }
+});
